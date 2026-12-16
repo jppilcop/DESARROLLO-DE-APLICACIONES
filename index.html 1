@@ -1,0 +1,1333 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Unidad Educativa Jim Irwin | Quito</title>
+
+    <meta name="description" content="Unidad Educativa Jim Irwin, institución educativa ubicada en Quito, Ecuador.">
+
+    <!-- Bootstrap 5 -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <style>
+
+        /* CONFIGURACIÓN GENERAL */
+
+        :root {
+            --azul-oscuro: #102C54;
+            --azul: #174A7E;
+            --azul-medio: #236A9F;
+            --celeste: #55B8D9;
+            --dorado: #E6B64C;
+            --blanco: #FFFFFF;
+            --gris: #64748B;
+            --fondo: #F3F7FC;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+            scroll-padding-top: 85px;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            color: #334155;
+            background: var(--blanco);
+        }
+
+        h1, h2, h3, h4, .navbar-brand {
+            font-family: 'Montserrat', sans-serif;
+        }
+
+        /* BARRA SUPERIOR */
+
+        .barra-superior {
+            background: var(--azul-oscuro);
+            color: white;
+            padding: 9px 0;
+            font-size: 13px;
+        }
+
+        .barra-superior i {
+            color: var(--dorado);
+            margin-right: 6px;
+        }
+
+        /* MENÚ DE NAVEGACIÓN */
+
+        .navbar {
+            background: white;
+            padding: 14px 0;
+            box-shadow: 0 3px 15px rgba(16, 44, 84, 0.10);
+        }
+
+        .navbar-brand {
+            color: var(--azul-oscuro) !important;
+            font-size: 19px;
+            font-weight: 800;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .logo-icono {
+            width: 45px;
+            height: 45px;
+            background: var(--azul-oscuro);
+            color: var(--dorado);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 12px;
+            font-size: 25px;
+        }
+
+        .navbar-nav .nav-link {
+            color: var(--azul-oscuro);
+            font-size: 13px;
+            font-weight: 600;
+            margin-left: 12px;
+            transition: 0.3s;
+        }
+
+        .navbar-nav .nav-link:hover {
+            color: var(--celeste);
+        }
+
+        /* INICIO */
+
+        .hero {
+            background:
+                linear-gradient(90deg, rgba(12, 35, 68, 0.94), rgba(23, 74, 126, 0.76)),
+                url('https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=1800&q=85');
+
+            background-size: cover;
+            background-position: center;
+            min-height: 590px;
+            display: flex;
+            align-items: center;
+            color: white;
+            padding: 90px 0;
+        }
+
+        .hero-contenido {
+            max-width: 750px;
+        }
+
+        .hero-etiqueta {
+            display: inline-block;
+            background: rgba(230, 182, 76, 0.18);
+            border: 1px solid var(--dorado);
+            color: #FDE7A9;
+            padding: 9px 20px;
+            border-radius: 30px;
+            font-size: 12px;
+            font-weight: 600;
+            letter-spacing: 1px;
+            margin-bottom: 25px;
+        }
+
+        .hero h1 {
+            font-size: clamp(35px, 5vw, 58px);
+            font-weight: 800;
+            line-height: 1.2;
+            margin-bottom: 22px;
+        }
+
+        .hero h1 span {
+            color: var(--dorado);
+        }
+
+        .hero p {
+            color: #E2EAF5;
+            font-size: 16px;
+            line-height: 1.9;
+            max-width: 650px;
+        }
+
+        .btn-principal {
+            background: var(--dorado);
+            color: var(--azul-oscuro);
+            border: none;
+            padding: 14px 27px;
+            border-radius: 8px;
+            font-weight: 700;
+            transition: 0.3s;
+        }
+
+        .btn-principal:hover {
+            background: white;
+            color: var(--azul-oscuro);
+            transform: translateY(-3px);
+        }
+
+        .btn-secundario {
+            border: 2px solid white;
+            color: white;
+            padding: 12px 27px;
+            border-radius: 8px;
+            font-weight: 600;
+            transition: 0.3s;
+        }
+
+        .btn-secundario:hover {
+            background: white;
+            color: var(--azul-oscuro);
+        }
+
+        /* ELEMENTOS GENERALES DE SECCIONES */
+
+        .seccion {
+            padding: 85px 0;
+        }
+
+        .subtitulo {
+            color: var(--azul-medio);
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            font-size: 12px;
+        }
+
+        .titulo-seccion {
+            color: var(--azul-oscuro);
+            font-size: 34px;
+            font-weight: 800;
+            margin: 12px 0 18px;
+        }
+
+        .linea-decorativa {
+            width: 65px;
+            height: 4px;
+            background: var(--dorado);
+            border-radius: 10px;
+            margin: 0 auto 25px;
+        }
+
+        .texto-seccion {
+            color: var(--gris);
+            line-height: 1.9;
+            font-size: 14px;
+        }
+
+        /* QUIÉNES SOMOS */
+
+        .seccion-nosotros {
+            background: white;
+        }
+
+        .imagen-nosotros {
+            width: 100%;
+            height: 390px;
+            object-fit: cover;
+            border-radius: 18px;
+            box-shadow: 0 15px 35px rgba(16, 44, 84, 0.16);
+        }
+
+        .nosotros-contenido {
+            padding: 15px;
+        }
+
+        .nosotros-contenido p {
+            font-size: 14px;
+            line-height: 2;
+            color: var(--gris);
+            text-align: justify;
+        }
+
+        .detalle-nosotros {
+            display: flex;
+            gap: 12px;
+            align-items: center;
+            margin-top: 22px;
+            color: var(--azul-oscuro);
+            font-weight: 600;
+            font-size: 14px;
+        }
+
+        .detalle-nosotros i {
+            color: var(--dorado);
+            font-size: 23px;
+        }
+
+        /* VALORES INSTITUCIONALES */
+
+        .seccion-valores {
+            background: var(--fondo);
+        }
+
+        .tarjeta-valor {
+            background: white;
+            padding: 32px 22px;
+            border-radius: 15px;
+            text-align: center;
+            height: 100%;
+            border-bottom: 4px solid var(--celeste);
+            box-shadow: 0 5px 20px rgba(16, 44, 84, 0.06);
+            transition: 0.3s;
+        }
+
+        .tarjeta-valor:hover {
+            transform: translateY(-7px);
+            border-bottom-color: var(--dorado);
+            box-shadow: 0 12px 25px rgba(16, 44, 84, 0.12);
+        }
+
+        .tarjeta-valor i {
+            font-size: 38px;
+            color: var(--azul-medio);
+            margin-bottom: 17px;
+        }
+
+        .tarjeta-valor h3 {
+            font-size: 17px;
+            font-weight: 700;
+            color: var(--azul-oscuro);
+            margin-bottom: 12px;
+        }
+
+        .tarjeta-valor p {
+            font-size: 13px;
+            color: var(--gris);
+            line-height: 1.8;
+        }
+
+        /* SERVICIOS */
+
+        .seccion-servicios {
+            background: white;
+        }
+
+        .tarjeta-servicio {
+            border: none;
+            border-radius: 15px;
+            overflow: hidden;
+            height: 100%;
+            box-shadow: 0 6px 22px rgba(16, 44, 84, 0.09);
+            transition: 0.3s;
+        }
+
+        .tarjeta-servicio:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 15px 30px rgba(16, 44, 84, 0.15);
+        }
+
+        .tarjeta-servicio img {
+            height: 205px;
+            width: 100%;
+            object-fit: cover;
+        }
+
+        .tarjeta-servicio .card-body {
+            padding: 25px;
+        }
+
+        .tarjeta-servicio h3 {
+            font-size: 17px;
+            font-weight: 700;
+            color: var(--azul-oscuro);
+        }
+
+        .tarjeta-servicio p {
+            color: var(--gris);
+            font-size: 13px;
+            line-height: 1.8;
+        }
+
+        .servicio-icono {
+            color: var(--azul-medio);
+            font-size: 23px;
+            margin-right: 8px;
+        }
+
+        /* MENSAJE INSTITUCIONAL */
+
+        .mensaje-institucional {
+            background: linear-gradient(110deg, var(--azul-oscuro), var(--azul-medio));
+            padding: 55px 20px;
+            text-align: center;
+            color: white;
+        }
+
+        .mensaje-institucional h2 {
+            font-size: 29px;
+            font-weight: 800;
+            margin-bottom: 15px;
+        }
+
+        .mensaje-institucional p {
+            color: #E2EAF5;
+            max-width: 700px;
+            margin: auto;
+            line-height: 1.9;
+            font-size: 14px;
+        }
+
+        /* VIDEO */
+
+        .seccion-video {
+            background: var(--fondo);
+        }
+
+        .video-contenedor {
+            max-width: 750px;
+            margin: auto;
+            overflow: hidden;
+            border-radius: 18px;
+            box-shadow: 0 12px 30px rgba(16, 44, 84, 0.15);
+            background: var(--azul-oscuro);
+            aspect-ratio: 16 / 9;
+        }
+
+        .video-contenedor iframe {
+            width: 100%;
+            height: 100%;
+            border: none;
+        }
+
+        /* INFORMACIÓN COMPLEMENTARIA */
+
+        .aviso-informacion {
+            background: #EAF5FB;
+            border-left: 5px solid var(--celeste);
+            padding: 22px;
+            border-radius: 10px;
+            color: var(--azul-oscuro);
+        }
+
+        .aviso-informacion i {
+            font-size: 25px;
+            color: var(--azul-medio);
+        }
+
+        /* CONTACTO */
+
+        .seccion-contacto {
+            background: white;
+        }
+
+        .contacto-info {
+            background: var(--azul-oscuro);
+            padding: 35px;
+            border-radius: 18px;
+            color: white;
+            height: 100%;
+        }
+
+        .contacto-info h3 {
+            font-size: 23px;
+            font-weight: 700;
+            margin-bottom: 25px;
+        }
+
+        .contacto-item {
+            display: flex;
+            gap: 15px;
+            align-items: flex-start;
+            margin-bottom: 25px;
+        }
+
+        .contacto-item i {
+            font-size: 23px;
+            color: var(--dorado);
+        }
+
+        .contacto-item p {
+            margin: 0;
+            font-size: 13px;
+            color: #DCE7F5;
+        }
+
+        .formulario {
+            background: var(--fondo);
+            padding: 35px;
+            border-radius: 18px;
+            height: 100%;
+        }
+
+        .formulario h3 {
+            color: var(--azul-oscuro);
+            font-weight: 800;
+            margin-bottom: 25px;
+        }
+
+        .form-control {
+            padding: 13px;
+            border: 1px solid #D6E0EC;
+            border-radius: 8px;
+            font-size: 13px;
+        }
+
+        .form-control:focus {
+            border-color: var(--celeste);
+            box-shadow: 0 0 0 3px rgba(85, 184, 217, 0.15);
+        }
+
+        .form-label {
+            font-size: 13px;
+            font-weight: 600;
+            color: var(--azul-oscuro);
+        }
+
+        /* PIE DE PÁGINA */
+
+        footer {
+            background: #091D38;
+            color: #DCE7F5;
+            padding: 45px 0 20px;
+        }
+
+        .footer-logo {
+            font-size: 20px;
+            font-weight: 800;
+            color: white;
+        }
+
+        .footer-logo i {
+            color: var(--dorado);
+        }
+
+        .footer-texto {
+            color: #AFC1D7;
+            font-size: 13px;
+            line-height: 1.9;
+            max-width: 420px;
+            margin: 15px auto;
+        }
+
+        .footer-enlaces a {
+            color: #DCE7F5;
+            text-decoration: none;
+            font-size: 13px;
+            margin: 0 10px;
+            transition: 0.3s;
+        }
+
+        .footer-enlaces a:hover {
+            color: var(--dorado);
+        }
+
+        .footer-final {
+            border-top: 1px solid rgba(255,255,255,0.12);
+            margin-top: 30px;
+            padding-top: 20px;
+            font-size: 12px;
+            color: #91A7C2;
+        }
+
+        /* DISEÑO RESPONSIVO */
+
+        @media (max-width: 991px) {
+
+            .navbar-nav {
+                padding-top: 15px;
+            }
+
+            .navbar-nav .nav-link {
+                margin-left: 0;
+                padding: 10px;
+            }
+
+            .hero {
+                min-height: 520px;
+            }
+
+            .imagen-nosotros {
+                height: 320px;
+            }
+        }
+
+        @media (max-width: 767px) {
+
+            .barra-superior {
+                text-align: center;
+            }
+
+            .hero {
+                min-height: auto;
+                padding: 100px 0 80px;
+                text-align: center;
+            }
+
+            .hero h1 {
+                font-size: 36px;
+            }
+
+            .hero p {
+                font-size: 14px;
+            }
+
+            .titulo-seccion {
+                font-size: 27px;
+            }
+
+            .seccion {
+                padding: 65px 0;
+            }
+
+            .imagen-nosotros {
+                height: 260px;
+            }
+
+            .contacto-info,
+            .formulario {
+                padding: 25px;
+            }
+
+            .mensaje-institucional h2 {
+                font-size: 23px;
+            }
+
+        }
+
+        @media (max-width: 400px) {
+
+            .navbar-brand {
+                font-size: 15px;
+            }
+
+            .hero h1 {
+                font-size: 30px;
+            }
+
+            .hero .btn {
+                width: 100%;
+                margin-bottom: 8px;
+            }
+
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <!-- BARRA SUPERIOR -->
+
+    <div class="barra-superior">
+        <div class="container">
+            <div class="d-flex justify-content-center justify-content-md-between flex-wrap gap-2">
+                <span><i class="bi bi-geo-alt-fill"></i> Quito, Ecuador</span>
+                <span><i class="bi bi-mortarboard-fill"></i> Unidad Educativa Jim Irwin</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- ENCABEZADO Y NAVEGACIÓN -->
+
+    <header>
+
+        <nav class="navbar navbar-expand-lg sticky-top">
+            <div class="container">
+
+                <a class="navbar-brand" href="#inicio">
+                    <span class="logo-icono">
+                        <i class="bi bi-mortarboard-fill"></i>
+                    </span>
+                    <span>
+                        UNIDAD EDUCATIVA<br>
+                        <small style="font-size: 13px; color: #236A9F;">JIM IRWIN</small>
+                    </span>
+                </a>
+
+                <button class="navbar-toggler" type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#menuPrincipal"
+                    aria-controls="menuPrincipal"
+                    aria-expanded="false"
+                    aria-label="Abrir menú">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="collapse navbar-collapse" id="menuPrincipal">
+
+                    <ul class="navbar-nav ms-auto">
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="#inicio">INICIO</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="#nosotros">QUIÉNES SOMOS</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="#valores">VALORES</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="#servicios">SERVICIOS</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="#video">VIDEO</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="#contacto">CONTACTO</a>
+                        </li>
+
+                    </ul>
+
+                </div>
+            </div>
+        </nav>
+
+    </header>
+
+    <main>
+
+        <!-- INICIO -->
+
+        <section id="inicio" class="hero">
+
+            <div class="container">
+
+                <div class="hero-contenido">
+
+                    <span class="hero-etiqueta">
+                        EDUCACIÓN · CONOCIMIENTO · FUTURO
+                    </span>
+
+                    <h1>
+                        UNIDAD EDUCATIVA
+                        <span>JIM IRWIN</span>
+                    </h1>
+
+                    <p>
+                        Una comunidad educativa comprometida con la formación
+                        académica, el desarrollo de conocimientos y la
+                        construcción de oportunidades para las nuevas generaciones.
+                        Ubicados en la ciudad de Quito, Ecuador.
+                    </p>
+
+                    <div class="d-flex flex-wrap gap-3 mt-4">
+
+                        <a href="#nosotros" class="btn btn-principal">
+                            Conócenos <i class="bi bi-arrow-right ms-2"></i>
+                        </a>
+
+                        <a href="#contacto" class="btn btn-secundario">
+                            Contáctanos
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- QUIÉNES SOMOS -->
+
+        <section id="nosotros" class="seccion seccion-nosotros">
+
+            <div class="container">
+
+                <div class="row align-items-center g-5">
+
+                    <div class="col-lg-6">
+
+                        <img
+                            src="https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&w=1100&q=85"
+                            alt="Estudiantes en un entorno educativo"
+                            class="img-fluid imagen-nosotros">
+
+                    </div>
+
+                    <article class="col-lg-6 nosotros-contenido">
+
+                        <span class="subtitulo">Nuestra institución</span>
+
+                        <h2 class="titulo-seccion">
+                            ¿Quiénes somos?
+                        </h2>
+
+                        <div class="linea-decorativa" style="margin-left: 0;"></div>
+
+                        <p>
+                            La Unidad Educativa Jim Irwin es una institución
+                            educativa ubicada en la ciudad de Quito, Ecuador.
+                            Su proyecto institucional se orienta a brindar
+                            espacios de aprendizaje que permitan a los estudiantes
+                            desarrollar sus capacidades, fortalecer sus conocimientos
+                            y prepararse para los desafíos de la sociedad actual.
+                        </p>
+
+                        <p>
+                            La educación constituye una herramienta fundamental
+                            para el crecimiento personal y colectivo. Por esta
+                            razón, la formación académica debe complementarse
+                            con el desarrollo de valores, la responsabilidad,
+                            el respeto y la participación activa de los estudiantes.
+                            La institución representa un espacio de convivencia
+                            y aprendizaje en el que se busca promover el pensamiento
+                            crítico, la creatividad y el interés por el conocimiento.
+                        </p>
+
+                        <p>
+                            A través de esta página web se propone facilitar el
+                            acceso a información institucional, presentar los
+                            servicios educativos y fortalecer la comunicación
+                            con las familias y la comunidad.
+                        </p>
+
+                        <div class="detalle-nosotros">
+                            <i class="bi bi-geo-alt-fill"></i>
+                            <span>Quito, Pichincha, Ecuador</span>
+                        </div>
+
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- VALORES -->
+
+        <section id="valores" class="seccion seccion-valores">
+
+            <div class="container">
+
+                <div class="text-center mb-5">
+
+                    <span class="subtitulo">Nuestra identidad</span>
+
+                    <h2 class="titulo-seccion">
+                        Formación integral
+                    </h2>
+
+                    <div class="linea-decorativa"></div>
+
+                    <p class="texto-seccion mx-auto" style="max-width: 650px;">
+                        La educación implica mucho más que adquirir conocimientos.
+                        También significa desarrollar capacidades y valores para
+                        construir una mejor sociedad.
+                    </p>
+
+                </div>
+
+                <div class="row g-4">
+
+                    <article class="col-md-6 col-lg-3">
+                        <div class="tarjeta-valor">
+
+                            <i class="bi bi-book-half"></i>
+
+                            <h3>Conocimiento</h3>
+
+                            <p>
+                                Promover el aprendizaje y el desarrollo
+                                de habilidades académicas.
+                            </p>
+
+                        </div>
+                    </article>
+
+                    <article class="col-md-6 col-lg-3">
+                        <div class="tarjeta-valor">
+
+                            <i class="bi bi-heart-fill"></i>
+
+                            <h3>Respeto</h3>
+
+                            <p>
+                                Fomentar relaciones basadas en la convivencia,
+                                la tolerancia y la consideración.
+                            </p>
+
+                        </div>
+                    </article>
+
+                    <article class="col-md-6 col-lg-3">
+                        <div class="tarjeta-valor">
+
+                            <i class="bi bi-lightbulb-fill"></i>
+
+                            <h3>Creatividad</h3>
+
+                            <p>
+                                Incentivar el pensamiento crítico y la
+                                búsqueda de nuevas ideas.
+                            </p>
+
+                        </div>
+                    </article>
+
+                    <article class="col-md-6 col-lg-3">
+                        <div class="tarjeta-valor">
+
+                            <i class="bi bi-people-fill"></i>
+
+                            <h3>Compromiso</h3>
+
+                            <p>
+                                Fortalecer la responsabilidad y la
+                                participación de la comunidad educativa.
+                            </p>
+
+                        </div>
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- SERVICIOS -->
+
+        <section id="servicios" class="seccion seccion-servicios">
+
+            <div class="container">
+
+                <div class="text-center mb-5">
+
+                    <span class="subtitulo">Comunidad educativa</span>
+
+                    <h2 class="titulo-seccion">
+                        Nuestros servicios
+                    </h2>
+
+                    <div class="linea-decorativa"></div>
+
+                    <p class="texto-seccion mx-auto" style="max-width: 650px;">
+                        Información y herramientas relacionadas con las
+                        principales actividades de la comunidad educativa.
+                    </p>
+
+                </div>
+
+                <div class="row g-4">
+
+                    <article class="col-md-6 col-lg-4">
+
+                        <div class="card tarjeta-servicio">
+
+                            <img
+                                src="https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=800&q=85"
+                                class="img-fluid"
+                                alt="Estudiantes participando en clases">
+
+                            <div class="card-body">
+
+                                <h3>
+                                    <i class="bi bi-book service-icono"></i>
+                                    Formación académica
+                                </h3>
+
+                                <p>
+                                    Espacios de aprendizaje orientados al
+                                    desarrollo de conocimientos y habilidades
+                                    en las diferentes áreas académicas.
+                                </p>
+
+                            </div>
+
+                        </div>
+
+                    </article>
+
+                    <article class="col-md-6 col-lg-4">
+
+                        <div class="card tarjeta-servicio">
+
+                            <img
+                                src="https://images.unsplash.com/photo-1529390079861-591de354faf5?auto=format&fit=crop&w=800&q=85"
+                                class="img-fluid"
+                                alt="Trabajo colaborativo de estudiantes">
+
+                            <div class="card-body">
+
+                                <h3>
+                                    <i class="bi bi-people-fill servicio-icono"></i>
+                                    Actividades educativas
+                                </h3>
+
+                                <p>
+                                    Desarrollo de actividades académicas,
+                                    culturales y formativas que fortalecen
+                                    la participación estudiantil.
+                                </p>
+
+                            </div>
+
+                        </div>
+
+                    </article>
+
+                    <article class="col-md-6 col-lg-4">
+
+                        <div class="card tarjeta-servicio">
+
+                            <img
+                                src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=800&q=85"
+                                class="img-fluid"
+                                alt="Uso de tecnología y herramientas digitales">
+
+                            <div class="card-body">
+
+                                <h3>
+                                    <i class="bi bi-laptop-fill servicio-icono"></i>
+                                    Recursos tecnológicos
+                                </h3>
+
+                                <p>
+                                    Aprovechamiento de herramientas digitales
+                                    como apoyo para el aprendizaje y la
+                                    organización de actividades académicas.
+                                </p>
+
+                            </div>
+
+                        </div>
+
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- MENSAJE INSTITUCIONAL -->
+
+        <section class="mensaje-institucional">
+
+            <div class="container">
+
+                <h2>
+                    ¡El futuro comienza con la educación!
+                </h2>
+
+                <p>
+                    Cada experiencia de aprendizaje representa una oportunidad
+                    para descubrir talentos, desarrollar habilidades y construir
+                    nuevas metas.
+                </p>
+
+            </div>
+
+        </section>
+
+        <!-- VIDEO -->
+
+        <section id="video" class="seccion seccion-video">
+
+            <div class="container">
+
+                <div class="text-center mb-5">
+
+                    <span class="subtitulo">Conoce más</span>
+
+                    <h2 class="titulo-seccion">
+                        Educación y aprendizaje
+                    </h2>
+
+                    <div class="linea-decorativa"></div>
+
+                    <p class="texto-seccion">
+                        Un espacio audiovisual para nuestra comunidad educativa.
+                    </p>
+
+                </div>
+
+                <div class="video-contenedor">
+
+                    <iframe
+                        src="https://www.youtube-nocookie.com/embed/it7Yfasq9rE"
+                        title="Video de la Unidad Educativa Jim Irwin"
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                        referrerpolicy="strict-origin-when-cross-origin"
+                        allowfullscreen>
+                    </iframe>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- INFORMACIÓN COMPLEMENTARIA -->
+
+        <aside class="container mb-5">
+
+            <div class="aviso-informacion">
+
+                <div class="d-flex align-items-center gap-3">
+
+                    <i class="bi bi-info-circle-fill"></i>
+
+                    <div>
+
+                        <h3 class="h6 fw-bold mb-1">
+                            Información para nuestra comunidad
+                        </h3>
+
+                        <p class="mb-0" style="font-size: 13px;">
+                            Este espacio está destinado a compartir información
+                            de interés, novedades y actividades relacionadas
+                            con la comunidad educativa.
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </aside>
+
+        <!-- CONTACTO -->
+
+        <section id="contacto" class="seccion seccion-contacto">
+
+            <div class="container">
+
+                <div class="text-center mb-5">
+
+                    <span class="subtitulo">Estamos para atenderte</span>
+
+                    <h2 class="titulo-seccion">
+                        Contáctanos
+                    </h2>
+
+                    <div class="linea-decorativa"></div>
+
+                    <p class="texto-seccion">
+                        Conoce nuestra ubicación y comunícate con nuestra comunidad educativa.
+                    </p>
+
+                </div>
+
+                <div class="row g-4">
+
+                    <div class="col-lg-5">
+
+                        <div class="contacto-info">
+
+                            <h3>Información institucional</h3>
+
+                            <div class="contacto-item">
+
+                                <i class="bi bi-geo-alt-fill"></i>
+
+                                <div>
+                                    <strong>Ubicación</strong>
+                                    <p>Quito, Pichincha, Ecuador.</p>
+                                </div>
+
+                            </div>
+
+                            <div class="contacto-item">
+
+                                <i class="bi bi-building-fill"></i>
+
+                                <div>
+                                    <strong>Institución</strong>
+                                    <p>Unidad Educativa Jim Irwin.</p>
+                                </div>
+
+                            </div>
+
+                            <div class="contacto-item">
+
+                                <i class="bi bi-envelope-fill"></i>
+
+                                <div>
+                                    <strong>Atención</strong>
+                                    <p>Consultas a través de los canales oficiales de la institución.</p>
+                                </div>
+
+                            </div>
+
+                            <div class="contacto-item">
+
+                                <i class="bi bi-globe"></i>
+
+                                <div>
+                                    <strong>Ciudad</strong>
+                                    <p>Quito - Ecuador.</p>
+                                </div>
+
+                            </div>
+
+                            <hr style="border-color: rgba(255,255,255,0.25);">
+
+                            <p style="font-size: 13px; color: #DCE7F5;">
+                                <i class="bi bi-mortarboard-fill me-2" style="color: #E6B64C;"></i>
+                                Educación para el desarrollo y el futuro.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                    <div class="col-lg-7">
+
+                        <div class="formulario">
+
+                            <h3>Envíanos un mensaje</h3>
+
+                            <form action="#" method="post">
+
+                                <div class="mb-3">
+
+                                    <label for="nombre" class="form-label">
+                                        Nombre completo
+                                    </label>
+
+                                    <input
+                                        type="text"
+                                        class="form-control"
+                                        id="nombre"
+                                        name="nombre"
+                                        placeholder="Escribe tu nombre"
+                                        required>
+
+                                </div>
+
+                                <div class="mb-3">
+
+                                    <label for="correo" class="form-label">
+                                        Correo electrónico
+                                    </label>
+
+                                    <input
+                                        type="email"
+                                        class="form-control"
+                                        id="correo"
+                                        name="correo"
+                                        placeholder="nombre@ejemplo.com"
+                                        required>
+
+                                </div>
+
+                                <div class="mb-3">
+
+                                    <label for="asunto" class="form-label">
+                                        Asunto
+                                    </label>
+
+                                    <input
+                                        type="text"
+                                        class="form-control"
+                                        id="asunto"
+                                        name="asunto"
+                                        placeholder="Motivo de tu consulta"
+                                        required>
+
+                                </div>
+
+                                <div class="mb-3">
+
+                                    <label for="mensaje" class="form-label">
+                                        Mensaje
+                                    </label>
+
+                                    <textarea
+                                        class="form-control"
+                                        id="mensaje"
+                                        name="mensaje"
+                                        rows="4"
+                                        placeholder="Escribe tu mensaje"
+                                        required></textarea>
+
+                                </div>
+
+                                <button type="submit" class="btn btn-principal w-100">
+                                    Enviar mensaje
+                                    <i class="bi bi-send-fill ms-2"></i>
+                                </button>
+
+                                <p class="text-secondary mt-3 mb-0" style="font-size: 11px;">
+                                    Formulario demostrativo. Para recibir mensajes
+                                    se necesita configurar un servicio de envío.
+                                </p>
+
+                            </form>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- PIE DE PÁGINA -->
+
+    <footer>
+
+        <div class="container text-center">
+
+            <div class="footer-logo">
+                <i class="bi bi-mortarboard-fill me-2"></i>
+                UNIDAD EDUCATIVA JIM IRWIN
+            </div>
+
+            <p class="footer-texto">
+                Institución educativa ubicada en Quito, Ecuador.
+                Un espacio para el aprendizaje, la formación y el desarrollo
+                de las nuevas generaciones.
+            </p>
+
+            <div class="footer-enlaces">
+
+                <a href="#inicio">Inicio</a>
+                <a href="#nosotros">Quiénes somos</a>
+                <a href="#servicios">Servicios</a>
+                <a href="#contacto">Contacto</a>
+
+            </div>
+
+            <div class="footer-final">
+
+                <p class="mb-1">
+                    Desarrollado por: JHONATAN PAÚL PILCO PILCO
+                </p>
+
+                <p class="mb-1">
+                    Asignatura: Desarrollo de Aplicaciones Web
+                </p>
+
+                <p class="mb-0">
+                    Proyecto académico | 2026
+                </p>
+
+            </div>
+
+        </div>
+
+    </footer>
+
+    <!-- JAVASCRIPT DE BOOTSTRAP -->
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
